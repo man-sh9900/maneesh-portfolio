@@ -17,18 +17,24 @@ export default function App() {
   const projects = [
     {
       title: "PeopleCloud Data & Audience Optimization Platform",
-      stack: "React • Node.js • PostgreSQL • Kafka • AWS • Prometheus • Grafana",
-      desc: "Worked on customer data processing and audience segmentation services used for personalized campaign execution. Improved PostgreSQL query performance, automated data validation workflows, optimized API response logic, reduced production latency by 40%, and improved reliability across event-driven data pipelines.",
+      stack:
+        "React • Node.js • PostgreSQL • Kafka • AWS • Prometheus • Grafana",
+      desc:
+        "Worked on customer data processing and audience segmentation services used for personalized campaign execution. Improved PostgreSQL query performance, automated data validation workflows, optimized API response logic, reduced production latency by 40%, and improved reliability across event-driven data pipelines.",
     },
     {
       title: "Banking Transaction Processing Platform",
-      stack: "Java • Spring Boot • React • PostgreSQL • Kafka • Docker • Kubernetes",
-      desc: "Developed and optimized transaction processing services for payments, fund transfers, and financial operations. Improved SQL performance by reducing transaction latency by 40%, implemented Kafka-based synchronization to prevent duplicate transactions, improved React performance, and automated CI/CD pipelines for faster deployments.",
+      stack:
+        "Java • Spring Boot • React • PostgreSQL • Kafka • Docker • Kubernetes",
+      desc:
+        "Developed and optimized transaction processing services for payments, fund transfers, and financial operations. Improved SQL performance by reducing transaction latency by 40%, implemented Kafka-based synchronization to prevent duplicate transactions, improved React performance, and automated CI/CD pipelines for faster deployments.",
     },
     {
       title: "Personal Finance Management Application",
-      stack: "React • Node.js • JWT • Machine Learning • PostgreSQL",
-      desc: "Designed and built a personal finance platform with goal-based budgeting, secure authentication, encrypted data handling, automated expense categorization, and financial tracking features focused on improving user engagement and financial planning.",
+      stack:
+        "React • Node.js • JWT • Machine Learning • PostgreSQL",
+      desc:
+        "Designed and built a personal finance platform with goal-based budgeting, secure authentication, encrypted data handling, automated expense categorization, and financial tracking features focused on improving user engagement and financial planning.",
     },
   ];
 
@@ -47,28 +53,39 @@ export default function App() {
 
       <section className="hero">
         <div className="heroText">
-          <p className="eyebrow">Software Engineer • 3+ Years Experience</p>
+          <p className="eyebrow">
+            Software Engineer • 3+ Years Experience
+          </p>
 
           <h1>Designing software that scales beyond the screen.</h1>
 
           <p className="intro">
-            I build full stack applications, cloud-native platforms, APIs, and
-            distributed systems using modern engineering practices.
+            I build scalable full stack applications, modern APIs,
+            distributed systems, and cloud-native solutions with a
+            focus on performance, reliability, and user experience.
           </p>
 
           <div className="actions">
             <a href="#projects">View Work</a>
-            <a href="https://github.com/man-sh9900" target="_blank">
+
+            <a
+              href="https://github.com/man-sh9900"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               GitHub
             </a>
-            <a href="mailto:maneesh.m@jobstechmails.com">Contact</a>
+
+            <a href="mailto:maneesh.m@jobstechmails.com">
+              Contact
+            </a>
           </div>
         </div>
 
         <div className="orbitCard">
           <h2>MK</h2>
           <p>Software Engineer</p>
-          <span>Java • React • AWS</span>
+          <span>Java • React • Spring Boot</span>
         </div>
       </section>
 
@@ -80,9 +97,9 @@ export default function App() {
 
         <p>
           Software Engineer with 3+ years of experience across frontend,
-          backend, cloud infrastructure, databases, APIs, and CI/CD pipelines. I
-          focus on clean architecture, performance, scalability, and
-          production-ready software.
+          backend, cloud infrastructure, databases, APIs, and CI/CD
+          pipelines. I focus on clean architecture, performance,
+          scalability, and production-ready software.
         </p>
       </section>
 
@@ -126,17 +143,17 @@ export default function App() {
         </div>
 
         <div className="focusList">
-          <p>Full stack application development</p>
-          <p>REST API design and integration</p>
-          <p>Cloud-native architecture</p>
-          <p>Microservices and distributed systems</p>
-          <p>CI/CD automation and release workflows</p>
+          <p>Full Stack Application Development</p>
+          <p>REST API Design & Integration</p>
+          <p>Cloud-Native Architecture</p>
+          <p>Microservices & Distributed Systems</p>
+          <p>CI/CD Automation & Release Workflows</p>
         </div>
       </section>
 
       <section id="projects" className="section">
         <p className="eyebrow">Projects</p>
-        <h2>Featured engineering work</h2>
+        <h2>Featured Engineering Work</h2>
 
         <div className="projects">
           {projects.map((project) => (
@@ -151,9 +168,21 @@ export default function App() {
 
       <section id="contact" className="contact">
         <p className="eyebrow">Contact</p>
-        <h2>Let’s build something scalable.</h2>
+        <h2>Let's Build Something Scalable.</h2>
+
         <p>Email: maneesh.m@jobstechmails.com</p>
-        <p>GitHub: github.com/man-sh9900</p>
+
+        <p>
+          GitHub:
+          <a
+            href="https://github.com/man-sh9900"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {" "}
+            github.com/man-sh9900
+          </a>
+        </p>
       </section>
     </main>
   );
