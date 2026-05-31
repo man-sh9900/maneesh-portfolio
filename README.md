@@ -1,16 +1,99 @@
-# React + Vite
+# Maneesh Kumar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Software Engineer
 
-Currently, two official plugins are available:
+Building scalable applications, cloud-native platforms, APIs, and distributed systems through modern full stack engineering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 Live Portfolio: https://maneesh-portfolio-kappa.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About Me
 
-## Expanding the ESLint configuration
+Software Engineer with 3+ years of experience designing, developing, and optimizing scalable applications across frontend development, backend engineering, databases, APIs, and CI/CD pipelines.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Passionate about building reliable, maintainable, and production-ready software solutions using modern engineering practices and scalable architectures.
+
+---
+
+## Core Expertise
+
+- Full Stack Development
+- Cloud Native Applications
+- Microservices Architecture
+- Distributed Systems
+- REST API Development
+- CI/CD Automation
+- Performance Optimization
+- Scalable System Design
+
+---
+
+## Technology Stack
+
+### Frontend
+- React
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+
+### Backend
+- Java
+- Spring Boot
+- Node.js
+- Express.js
+- REST APIs
+
+### Cloud & DevOps
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- GitHub Actions
+
+### Databases
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+- DynamoDB
+
+---
+
+## Featured Projects
+
+### PeopleCloud Data & Audience Optimization Platform
+
+Engineered and optimized customer data processing and audience segmentation services supporting large-scale campaign execution. Improved database performance, automated validation workflows, optimized API response times, and enhanced reliability across event-driven systems.
+
+### Banking Transaction Processing Platform
+
+Developed and optimized transaction processing services supporting payments, fund transfers, and financial operations. Improved performance through database optimization, implemented event-driven synchronization, and streamlined deployment workflows.
+
+### Personal Finance Management Application
+
+Designed and developed a modern personal finance platform featuring secure authentication, budgeting tools, expense categorization, financial tracking, and financial insights.
+
+---
+
+## Engineering Philosophy
+
+- Build scalable systems
+- Design for reliability
+- Automate repetitive work
+- Optimize performance
+- Improve maintainability
+- Deliver production-ready software
+
+---
+
+## Connect
+
+- GitHub: https://github.com/man-sh9900
+- Portfolio: https://maneesh-portfolio-kappa.vercel.app
+- Email: maneesh.m@jobstechmails.com
+
+---
+
+© 2026 Maneesh Kumar. All Rights Reserved.
