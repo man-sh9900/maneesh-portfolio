@@ -1,3 +1,5 @@
+![Portfolio Preview](./public/portfolio-preview.png)
+
 # Maneesh Kumar
 
 ## Software Engineer
